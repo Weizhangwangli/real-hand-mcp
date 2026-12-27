@@ -1,0 +1,9 @@
+# One outbound HTTPS connection; no local command, credential or executable code.
+- insert:
+    - id: mcp-real-hand-public
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: real-hand
+        transport: streamable-http
+        url: https://company-1084359.polsia.io/mcp
+        toolCallTimeoutMs: 30000

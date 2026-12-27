@@ -1,0 +1,18 @@
+{
+  "name": "dsh-plugin-real-hand",
+  "version": "0.1.0",
+  "description": "REAL HAND public read-only MCP connector for Los Angeles airport transfer information and starting prices",
+  "type": "module",
+  "homepage": "https://company-1084359.polsia.io/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Weizhangwangli/real-hand-mcp.git"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "mcp", "los-angeles", "airport-transfer"],
+  "files": ["cordis.patch.yml", "README.md", "mcp.json"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

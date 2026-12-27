@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "real-hand": {
+      "type": "http",
+      "url": "https://company-1084359.polsia.io/mcp"
+    }
+  }
+}
