@@ -1,0 +1,13 @@
+name: Public MCP smoke test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test-public-mcp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate read-only public MCP endpoint
+        run: python3 verify_mcp.py
